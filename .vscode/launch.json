@@ -1,0 +1,36 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "FixKampus (Local USB Debugging - 127.0.0.1:8000)",
+      "cwd": "mobile",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "--dart-define=API_BASE_URL=http://127.0.0.1:8000/api"
+      ]
+    },
+    {
+      "name": "FixKampus (Cloud Default - Tencent SINGAPORE - 2)",
+      "cwd": "mobile",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "args": [
+        "--dart-define=API_BASE_URL=http://129.226.82.190/api"
+      ]
+    },
+    {
+      "name": "FixKampus (Web Edge - Local Backend)",
+      "cwd": "mobile",
+      "request": "launch",
+      "type": "dart",
+      "program": "lib/main.dart",
+      "deviceId": "edge",
+      "args": [
+        "--dart-define=API_BASE_URL=http://127.0.0.1:8000/api"
+      ]
+    }
+  ]
+}
